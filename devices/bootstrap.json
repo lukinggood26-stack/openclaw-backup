@@ -1,0 +1,44 @@
+{
+  "CrHvzwGzhIMYUeVjlbf5TyUZxC10oCwxz19QZU4DYhQ": {
+    "token": "CrHvzwGzhIMYUeVjlbf5TyUZxC10oCwxz19QZU4DYhQ",
+    "profile": {
+      "roles": [
+        "node",
+        "operator"
+      ],
+      "scopes": [
+        "operator.approvals",
+        "operator.read",
+        "operator.talk.secrets",
+        "operator.write"
+      ]
+    },
+    "redeemedProfile": {
+      "roles": [],
+      "scopes": []
+    },
+    "issuedAtMs": 1775566243867,
+    "ts": 1775566243867
+  },
+  "MxcLM0eEMm14jDH0XFwMOraG6JCxuykQC4ExAq4Wxvg": {
+    "token": "MxcLM0eEMm14jDH0XFwMOraG6JCxuykQC4ExAq4Wxvg",
+    "ts": 1775566280464,
+    "profile": {
+      "roles": [
+        "node",
+        "operator"
+      ],
+      "scopes": [
+        "operator.approvals",
+        "operator.read",
+        "operator.talk.secrets",
+        "operator.write"
+      ]
+    },
+    "redeemedProfile": {
+      "roles": [],
+      "scopes": []
+    },
+    "issuedAtMs": 1775566280464
+  }
+}

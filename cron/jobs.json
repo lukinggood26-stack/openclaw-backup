@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "jobs": [
+    {
+      "id": "c93527e0-d6a9-422f-bd8d-9c7f5bda4cd7",
+      "agentId": "main",
+      "sessionKey": "agent:main:main",
+      "name": "openclaw-workspace-backup",
+      "enabled": true,
+      "createdAtMs": 1775742481386,
+      "updatedAtMs": 1775908903986,
+      "schedule": {
+        "expr": "0 */2 * * *",
+        "kind": "cron",
+        "staggerMs": 300000
+      },
+      "sessionTarget": "main",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "systemEvent",
+        "text": "Run OpenClaw workspace backup script"
+      },
+      "delivery": {
+        "mode": "none"
+      },
+      "state": {
+        "nextRunAtMs": 1775916059274,
+        "lastRunAtMs": 1775908859282,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 44704,
+        "lastDeliveryStatus": "not-requested",
+        "consecutiveErrors": 0
+      }
+    }
+  ]
+}

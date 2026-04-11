@@ -1,0 +1,89 @@
+{
+  "273973d343892e6a55c9a1515f6b9f18c813b2b0f0a48409fce55a14294680d6": {
+    "deviceId": "273973d343892e6a55c9a1515f6b9f18c813b2b0f0a48409fce55a14294680d6",
+    "publicKey": "uYcOGkwPu8mMNxRPQCc8oQdfF0svhwiHloYGrY1-_LQ",
+    "platform": "linux",
+    "clientId": "gateway-client",
+    "clientMode": "backend",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.read",
+      "operator.admin",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing",
+      "operator.talk.secrets"
+    ],
+    "approvedScopes": [
+      "operator.read",
+      "operator.admin",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing",
+      "operator.talk.secrets"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "hPrEFiE2rNIKlAdlME4Gg7-MVoav0iGNunkBtgaiDlY",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.talk.secrets",
+          "operator.write"
+        ],
+        "createdAtMs": 1775565442634,
+        "rotatedAtMs": 1775566645189
+      }
+    },
+    "createdAtMs": 1775565442634,
+    "approvedAtMs": 1775566645189
+  },
+  "fc41eda10afdcf8d67cf75d8c156b808ac7ea61c92c093bcee5a260a72902fa6": {
+    "deviceId": "fc41eda10afdcf8d67cf75d8c156b808ac7ea61c92c093bcee5a260a72902fa6",
+    "publicKey": "ysYtf8Xz2IqFMRZ6ZPc6YcdkIoubmUKUEvssQDxD8l4",
+    "platform": "Win32",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "9FNTadcRQ531RVRx15UWKWUWcPgBStmTJxDqOBzyZl4",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1775650652059,
+        "lastUsedAtMs": 1775912500639
+      }
+    },
+    "createdAtMs": 1775650652058,
+    "approvedAtMs": 1775650652058
+  }
+}

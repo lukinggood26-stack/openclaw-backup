@@ -1,0 +1,22 @@
+{
+  "entries": {
+    "/home/papa/.openclaw/openclaw.json": {
+      "lastKnownGood": {
+        "hash": "045abd1755155f88e63cb4d69cb43a8cd302031416944775122ccb07d822080c",
+        "bytes": 6053,
+        "mtimeMs": 1775853472574.7478,
+        "ctimeMs": 1775853472574.7478,
+        "dev": "2096",
+        "ino": "398971",
+        "mode": 384,
+        "nlink": 1,
+        "uid": 1000,
+        "gid": 1000,
+        "hasMeta": true,
+        "gatewayMode": "local",
+        "observedAt": "2026-04-10T20:37:53.190Z"
+      },
+      "lastObservedSuspiciousSignature": null
+    }
+  }
+}

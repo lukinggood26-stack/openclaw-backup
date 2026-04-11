@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "socket": {
+    "path": "/home/papa/.openclaw/exec-approvals.sock",
+    "token": "NLhQDh2NCYzYvm3JaaBpQrKtFoalnVuL"
+  },
+  "defaults": {},
+  "agents": {}
+}

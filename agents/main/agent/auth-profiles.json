@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "profiles": {
+    "ollama:default": {
+      "type": "api_key",
+      "provider": "ollama",
+      "key": "ollama-local"
+    },
+    "moonshot:default": {
+      "type": "api_key",
+      "provider": "moonshot",
+      "key": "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"
+    }
+  }
+}

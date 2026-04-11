@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "lastGood": {
+    "ollama": "ollama:default",
+    "moonshot": "moonshot:default"
+  },
+  "usageStats": {
+    "ollama:default": {
+      "errorCount": 0,
+      "lastFailureAt": 1775853360063,
+      "lastUsed": 1775914041933
+    },
+    "moonshot:default": {
+      "errorCount": 0,
+      "lastFailureAt": 1775852308151,
+      "lastUsed": 1775852308168
+    }
+  }
+}
